@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>Mobile Application Development | Samuel Fu</title>
+  <meta name="description" content="Three iOS prototypes by Samuel Fu exploring ARKit furniture and measurement interfaces, and Bluetooth Low Energy data capture.">
+  <link rel="canonical" href="https://samuelfu.dev/projects/mobile-applications/">
+  <link rel="alternate" hreflang="en" href="https://samuelfu.dev/projects/mobile-applications/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://samuelfu.dev/zh-hant/projects/mobile-applications/">
+  <link rel="alternate" hreflang="x-default" href="https://samuelfu.dev/projects/mobile-applications/">
+  <link rel="stylesheet" href="/css/site.css">
+  <script src="/js/project-demos.js" defer></script>
+</head>
+<body id="page-top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a class="wordmark" href="/">Samuel Fu</a>
+      <nav aria-label="Main navigation">
+        <a href="/#experience">Experience</a>
+        <a href="/#portfolio">Projects</a>
+        <a href="/#insights">Insights</a>
+        <a href="/#contact">Contact</a>
+        <a class="language" href="/zh-hant/projects/mobile-applications/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="frame section app-page">
+    <a class="text-link" href="/#portfolio"><span aria-hidden="true">←</span> All projects</a>
+    <div class="app-intro">
+      <h1>Mobile Application Development</h1>
+      <p>These iOS prototypes explore how to turn spatial tracking and Bluetooth measurements into information people can use on a phone.</p>
+    </div>
+    <div class="app-grid">
+      <article class="app-card" data-demo>
+        <div class="app-copy">
+          <p class="label">iOS · ARKit</p>
+          <h2 id="ar-furniture">AR Furniture</h2>
+          <p>View a piece of furniture through the camera with an on-screen guide for changing its viewing angle.</p>
+          <p><strong>Engineering focus</strong> The prototype pairs ARKit camera tracking with an orientation guide so the user can see how the furniture relates to the surrounding space.</p>
+        </div>
+        <img class="app-poster" id="ar-furniture-demo" src="/img/portfolio/ar-furniture.webp" width="300" height="535" loading="lazy" decoding="async" alt="AR Furniture displays a yellow chair with a curved orientation guide">
+        <div class="app-controls">
+          <button class="button demo-button" type="button" hidden aria-controls="ar-furniture-demo" aria-describedby="ar-furniture" data-gif="/img/portfolio/1.gif" data-play="Play GIF" data-stop="Stop GIF" data-loading="Loading GIF…" data-error="The GIF could not be loaded. Try playing it again.">Play GIF</button>
+          <noscript><a href="/img/portfolio/1.gif">Open the AR Furniture GIF</a></noscript>
+          <span class="demo-status" role="status"></span>
+        </div>
+      </article>
+
+      <article class="app-card" data-demo>
+        <div class="app-copy">
+          <p class="label">iOS · ARKit</p>
+          <h2 id="ar-ruler">AR Ruler</h2>
+          <p>Mark two points in the camera view and see the estimated distance between them as an on-screen ruler.</p>
+          <p><strong>Engineering focus</strong> ARKit tracks points in the scene. The app uses those points to display the measurement in inches and keep the scale aligned with the object as the camera moves.</p>
+        </div>
+        <img class="app-poster" id="ar-ruler-demo" src="/img/portfolio/ar-ruler.webp" width="300" height="535" loading="lazy" decoding="async" alt="AR Ruler overlays a yellow ruler and an inch measurement on a keyboard">
+        <div class="app-controls">
+          <button class="button demo-button" type="button" hidden aria-controls="ar-ruler-demo" aria-describedby="ar-ruler" data-gif="/img/portfolio/2.gif" data-play="Play GIF" data-stop="Stop GIF" data-loading="Loading GIF…" data-error="The GIF could not be loaded. Try playing it again.">Play GIF</button>
+          <noscript><a href="/img/portfolio/2.gif">Open the AR Ruler GIF</a></noscript>
+          <span class="demo-status" role="status"></span>
+        </div>
+      </article>
+
+      <article class="app-card" data-demo>
+        <div class="app-copy">
+          <p class="label">iOS · Bluetooth Low Energy</p>
+          <h2 id="blood-pressure-monitor">Blood Pressure Monitor</h2>
+          <p>Follow the capture progress for a connected blood pressure monitor and view systolic and diastolic readings in mmHg.</p>
+          <p><strong>Engineering focus</strong> The BLE interface receives readings from the device. The screen gives capture progress and the measurement values separate display areas.</p>
+        </div>
+        <img class="app-poster" id="blood-pressure-demo" src="/img/portfolio/blood-pressure-monitor.webp" width="300" height="533" loading="lazy" decoding="async" alt="Blood Pressure Monitor shows capture progress and fields for systolic and diastolic readings">
+        <div class="app-controls">
+          <button class="button demo-button" type="button" hidden aria-controls="blood-pressure-demo" aria-describedby="blood-pressure-monitor" data-gif="/img/portfolio/3.gif" data-play="Play GIF" data-stop="Stop GIF" data-loading="Loading GIF…" data-error="The GIF could not be loaded. Try playing it again.">Play GIF</button>
+          <noscript><a href="/img/portfolio/3.gif">Open the Blood Pressure Monitor GIF</a></noscript>
+          <span class="demo-status" role="status"></span>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="frame site-footer">
+    <span>Samuel Fu</span>
+    <a href="#page-top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
